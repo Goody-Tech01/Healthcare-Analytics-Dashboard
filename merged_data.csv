@@ -1,0 +1,201 @@
+Patient_ID,Name,Age,Gender,City,Appointment_ID,Doctor_ID,Appointment_Date,Status,Doctor_Name,Specialization,Experience_Years,Treatment_ID,Diagnosis,Severity,Treatment_Type,Recovered,Bill_ID,Amount,Payment_Method,Paid
+1,Patient_1,55,Female,Lagos,1,1,2026-07-08,Completed,Doctor_1,Cardiology,25,1,Hypertension,9,Medication,0,1,158390,Cash,1
+2,Patient_2,32,Female,Port Harcourt,2,5,2026-07-01,Pending,Doctor_5,General,12,2,Fracture,3,Surgery,0,2,59105,Cash,0
+3,Patient_3,79,Female,Lagos,3,2,2026-07-12,Completed,Doctor_2,Neurology,8,3,Hypertension,6,Surgery,0,3,96423,Insurance,1
+4,Patient_4,52,Male,Benin,4,2,2026-07-27,Completed,Doctor_2,Neurology,8,4,Flu,10,Therapy,0,4,161300,Insurance,0
+5,Patient_5,20,Male,Warri,5,2,2026-07-28,Pending,Doctor_2,Neurology,8,5,Fracture,2,Surgery,0,5,49857,Insurance,1
+6,Patient_6,28,Female,Warri,6,4,2026-07-23,Completed,Doctor_4,Orthopedics,13,6,Hypertension,2,Therapy,1,6,40607,Insurance,0
+7,Patient_7,28,Female,Benin,7,5,2026-07-21,Pending,Doctor_5,General,12,7,Typhoid,9,Therapy,0,7,150626,Cash,0
+8,Patient_8,70,Male,Warri,8,7,2026-07-07,Completed,Doctor_7,Dermatology,9,8,Flu,10,Medication,0,8,176477,Card,1
+9,Patient_9,74,Female,Abuja,9,5,2026-07-24,Completed,Doctor_5,General,12,9,Hypertension,9,Surgery,0,9,164478,Insurance,1
+10,Patient_10,75,Female,Warri,10,4,2026-07-05,Pending,Doctor_4,Orthopedics,13,10,Fracture,9,Medication,0,10,164765,Cash,0
+11,Patient_11,27,Male,Benin,11,10,2026-07-13,Completed,Doctor_10,Gynecology,7,11,Fracture,10,Therapy,0,11,163238,Insurance,0
+12,Patient_12,61,Male,Port Harcourt,12,5,2026-07-11,Cancelled,Doctor_5,General,12,12,Flu,2,Surgery,0,12,40182,Card,0
+13,Patient_13,79,Female,Port Harcourt,13,3,2026-07-04,Completed,Doctor_3,Pediatrics,5,13,Hypertension,5,Therapy,1,13,86517,Cash,1
+14,Patient_14,66,Male,Port Harcourt,14,9,2026-07-20,Pending,Doctor_9,Urology,22,14,Fracture,6,Medication,0,14,98665,Card,1
+15,Patient_15,33,Male,Abuja,15,10,2026-07-03,Pending,Doctor_10,Gynecology,7,15,Malaria,8,Therapy,0,15,129120,Cash,1
+16,Patient_16,78,Male,Warri,16,9,2026-07-14,Pending,Doctor_9,Urology,22,16,Hypertension,4,Therapy,0,16,87605,Cash,1
+17,Patient_17,43,Female,Benin,17,9,2026-07-08,Completed,Doctor_9,Urology,22,17,Malaria,4,Surgery,1,17,65689,Insurance,0
+18,Patient_18,55,Male,Lagos,18,2,2026-07-02,Cancelled,Doctor_2,Neurology,8,18,Malaria,4,Medication,0,18,75827,Cash,0
+19,Patient_19,35,Female,Abuja,19,9,2026-07-19,Completed,Doctor_9,Urology,22,19,Fracture,10,Medication,0,19,170498,Card,0
+20,Patient_20,24,Male,Benin,20,6,2026-07-15,Completed,Doctor_6,ENT,12,20,Malaria,1,Medication,1,20,33193,Insurance,1
+21,Patient_21,69,Male,Abuja,21,4,2026-07-15,Completed,Doctor_4,Orthopedics,13,21,Fracture,3,Medication,1,21,59127,Card,0
+22,Patient_22,73,Male,Benin,22,9,2026-07-21,Completed,Doctor_9,Urology,22,22,Malaria,9,Medication,0,22,164692,Cash,0
+23,Patient_23,44,Female,Benin,23,4,2026-07-02,Pending,Doctor_4,Orthopedics,13,23,Fracture,3,Medication,0,23,62793,Card,1
+24,Patient_24,36,Female,Port Harcourt,24,8,2026-07-10,Completed,Doctor_8,Oncology,8,24,Malaria,4,Therapy,1,24,89108,Insurance,0
+25,Patient_25,65,Female,Lagos,25,1,2026-07-17,Completed,Doctor_1,Cardiology,25,25,Typhoid,9,Medication,0,25,156640,Cash,0
+26,Patient_26,22,Male,Abuja,26,7,2026-07-19,Completed,Doctor_7,Dermatology,9,26,Hypertension,4,Therapy,1,26,66302,Insurance,0
+27,Patient_27,44,Female,Warri,27,4,2026-07-11,Completed,Doctor_4,Orthopedics,13,27,Flu,4,Surgery,1,27,69288,Insurance,1
+28,Patient_28,47,Female,Lagos,28,1,2026-07-19,Completed,Doctor_1,Cardiology,25,28,Malaria,2,Therapy,1,28,41984,Insurance,1
+29,Patient_29,26,Female,Lagos,29,4,2026-07-06,Completed,Doctor_4,Orthopedics,13,29,Hypertension,8,Therapy,0,29,134912,Insurance,0
+30,Patient_30,60,Female,Lagos,30,3,2026-07-04,Completed,Doctor_3,Pediatrics,5,30,Typhoid,9,Surgery,0,30,149232,Insurance,0
+31,Patient_31,63,Female,Abuja,31,5,2026-07-09,Completed,Doctor_5,General,12,31,Malaria,1,Therapy,1,31,33879,Card,0
+32,Patient_32,18,Female,Abuja,32,5,2026-07-15,Completed,Doctor_5,General,12,32,Fracture,9,Therapy,0,32,140316,Cash,0
+33,Patient_33,78,Male,Port Harcourt,33,1,2026-07-19,Pending,Doctor_1,Cardiology,25,33,Typhoid,9,Surgery,0,33,144176,Cash,1
+34,Patient_34,41,Male,Warri,34,4,2026-07-22,Completed,Doctor_4,Orthopedics,13,34,Flu,2,Therapy,1,34,48316,Insurance,0
+35,Patient_35,77,Male,Abuja,35,3,2026-07-01,Pending,Doctor_3,Pediatrics,5,35,Flu,3,Surgery,0,35,71951,Insurance,0
+36,Patient_36,35,Male,Lagos,36,7,2026-07-28,Pending,Doctor_7,Dermatology,9,36,Typhoid,8,Medication,0,36,140083,Card,1
+37,Patient_37,70,Male,Abuja,37,1,2026-07-13,Completed,Doctor_1,Cardiology,25,37,Flu,6,Medication,0,37,104146,Card,1
+38,Patient_38,61,Female,Lagos,38,2,2026-07-09,Pending,Doctor_2,Neurology,8,38,Hypertension,3,Surgery,0,38,51253,Cash,1
+39,Patient_39,40,Female,Benin,39,10,2026-07-04,Pending,Doctor_10,Gynecology,7,39,Hypertension,7,Medication,0,39,118346,Cash,1
+40,Patient_40,18,Male,Warri,40,7,2026-07-22,Completed,Doctor_7,Dermatology,9,40,Hypertension,6,Surgery,0,40,116737,Cash,1
+41,Patient_41,50,Female,Benin,41,6,2026-07-10,Completed,Doctor_6,ENT,12,41,Typhoid,9,Medication,0,41,153777,Insurance,1
+42,Patient_42,61,Male,Port Harcourt,42,10,2026-07-18,Completed,Doctor_10,Gynecology,7,42,Flu,1,Surgery,1,42,26887,Card,1
+43,Patient_43,47,Female,Benin,43,4,2026-07-26,Completed,Doctor_4,Orthopedics,13,43,Malaria,3,Surgery,1,43,66890,Insurance,1
+44,Patient_44,23,Male,Warri,44,4,2026-07-05,Pending,Doctor_4,Orthopedics,13,44,Malaria,1,Medication,0,44,35569,Insurance,0
+45,Patient_45,47,Female,Port Harcourt,45,4,2026-07-13,Cancelled,Doctor_4,Orthopedics,13,45,Fracture,8,Medication,0,45,129835,Insurance,0
+46,Patient_46,75,Male,Benin,46,4,2026-07-23,Completed,Doctor_4,Orthopedics,13,46,Fracture,9,Medication,0,46,158265,Cash,0
+47,Patient_47,47,Male,Benin,47,9,2026-07-20,Pending,Doctor_9,Urology,22,47,Fracture,6,Therapy,0,47,118569,Insurance,1
+48,Patient_48,71,Female,Abuja,48,8,2026-07-25,Completed,Doctor_8,Oncology,8,48,Flu,4,Therapy,1,48,80879,Insurance,0
+49,Patient_49,35,Female,Lagos,49,5,2026-07-11,Completed,Doctor_5,General,12,49,Hypertension,6,Medication,0,49,99534,Cash,0
+50,Patient_50,42,Male,Abuja,50,2,2026-07-11,Completed,Doctor_2,Neurology,8,50,Fracture,9,Surgery,0,50,142040,Cash,1
+51,Patient_51,42,Male,Port Harcourt,51,7,2026-07-12,Completed,Doctor_7,Dermatology,9,51,Fracture,5,Surgery,1,51,97636,Insurance,0
+52,Patient_52,49,Male,Warri,52,7,2026-07-13,Completed,Doctor_7,Dermatology,9,52,Fracture,6,Therapy,0,52,100408,Card,0
+53,Patient_53,80,Male,Benin,53,10,2026-07-01,Completed,Doctor_10,Gynecology,7,53,Fracture,2,Medication,1,53,50128,Cash,0
+54,Patient_54,34,Female,Warri,54,4,2026-07-11,Completed,Doctor_4,Orthopedics,13,54,Flu,7,Surgery,0,54,118266,Cash,1
+55,Patient_55,19,Male,Warri,55,4,2026-07-25,Completed,Doctor_4,Orthopedics,13,55,Malaria,1,Medication,1,55,26532,Cash,0
+56,Patient_56,33,Male,Benin,56,2,2026-07-07,Completed,Doctor_2,Neurology,8,56,Flu,8,Surgery,0,56,130498,Insurance,0
+57,Patient_57,67,Male,Warri,57,2,2026-07-10,Completed,Doctor_2,Neurology,8,57,Fracture,10,Surgery,0,57,178429,Cash,0
+58,Patient_58,55,Male,Lagos,58,5,2026-07-20,Pending,Doctor_5,General,12,58,Hypertension,2,Medication,0,58,46377,Insurance,1
+59,Patient_59,60,Female,Lagos,59,9,2026-07-01,Completed,Doctor_9,Urology,22,59,Fracture,7,Medication,0,59,124205,Card,1
+60,Patient_60,63,Male,Benin,60,3,2026-07-21,Cancelled,Doctor_3,Pediatrics,5,60,Hypertension,5,Therapy,0,60,95843,Card,1
+61,Patient_61,70,Female,Warri,61,4,2026-07-03,Pending,Doctor_4,Orthopedics,13,61,Fracture,5,Medication,0,61,104591,Card,1
+62,Patient_62,39,Male,Benin,62,6,2026-07-07,Completed,Doctor_6,ENT,12,62,Flu,6,Surgery,0,62,104163,Insurance,1
+63,Patient_63,53,Male,Port Harcourt,63,4,2026-07-24,Completed,Doctor_4,Orthopedics,13,63,Fracture,7,Therapy,0,63,134843,Cash,1
+64,Patient_64,59,Female,Benin,64,1,2026-07-08,Completed,Doctor_1,Cardiology,25,64,Typhoid,7,Surgery,0,64,131756,Insurance,1
+65,Patient_65,48,Female,Benin,65,9,2026-07-23,Completed,Doctor_9,Urology,22,65,Flu,8,Surgery,0,65,133237,Cash,0
+66,Patient_66,64,Male,Warri,66,2,2026-07-25,Cancelled,Doctor_2,Neurology,8,66,Typhoid,3,Medication,0,66,74202,Card,1
+67,Patient_67,64,Female,Lagos,67,4,2026-07-12,Completed,Doctor_4,Orthopedics,13,67,Flu,3,Medication,1,67,73200,Insurance,0
+68,Patient_68,35,Male,Lagos,68,9,2026-07-05,Completed,Doctor_9,Urology,22,68,Malaria,8,Medication,0,68,143810,Card,1
+69,Patient_69,48,Female,Warri,69,3,2026-07-09,Pending,Doctor_3,Pediatrics,5,69,Malaria,8,Medication,0,69,138130,Card,0
+70,Patient_70,54,Male,Abuja,70,3,2026-07-10,Pending,Doctor_3,Pediatrics,5,70,Typhoid,2,Medication,0,70,53286,Card,0
+71,Patient_71,67,Female,Benin,71,8,2026-07-19,Completed,Doctor_8,Oncology,8,71,Flu,7,Therapy,0,71,130349,Cash,0
+72,Patient_72,78,Male,Abuja,72,5,2026-07-06,Completed,Doctor_5,General,12,72,Typhoid,4,Therapy,1,72,67459,Cash,0
+73,Patient_73,44,Female,Port Harcourt,73,8,2026-07-08,Completed,Doctor_8,Oncology,8,73,Flu,5,Therapy,1,73,94877,Cash,0
+74,Patient_74,77,Female,Port Harcourt,74,4,2026-07-18,Completed,Doctor_4,Orthopedics,13,74,Typhoid,4,Surgery,1,74,69660,Cash,0
+75,Patient_75,28,Female,Port Harcourt,75,10,2026-07-15,Pending,Doctor_10,Gynecology,7,75,Fracture,2,Therapy,0,75,44964,Insurance,1
+76,Patient_76,78,Female,Port Harcourt,76,9,2026-07-03,Completed,Doctor_9,Urology,22,76,Malaria,10,Surgery,0,76,179069,Card,1
+77,Patient_77,19,Male,Abuja,77,10,2026-07-01,Completed,Doctor_10,Gynecology,7,77,Hypertension,5,Medication,1,77,104781,Cash,1
+78,Patient_78,51,Female,Warri,78,3,2026-07-14,Pending,Doctor_3,Pediatrics,5,78,Malaria,8,Surgery,0,78,136401,Card,1
+79,Patient_79,38,Male,Abuja,79,6,2026-07-16,Completed,Doctor_6,ENT,12,79,Fracture,5,Therapy,1,79,81202,Card,0
+80,Patient_80,38,Female,Warri,80,2,2026-07-13,Pending,Doctor_2,Neurology,8,80,Malaria,9,Therapy,0,80,157779,Card,1
+81,Patient_81,21,Male,Port Harcourt,81,6,2026-07-16,Completed,Doctor_6,ENT,12,81,Malaria,8,Medication,0,81,133750,Insurance,0
+82,Patient_82,77,Female,Benin,82,8,2026-07-21,Completed,Doctor_8,Oncology,8,82,Typhoid,10,Therapy,0,82,160189,Card,0
+83,Patient_83,53,Female,Lagos,83,4,2026-07-04,Pending,Doctor_4,Orthopedics,13,83,Malaria,8,Therapy,0,83,130045,Card,1
+84,Patient_84,50,Female,Benin,84,8,2026-07-08,Pending,Doctor_8,Oncology,8,84,Hypertension,8,Medication,0,84,137569,Cash,0
+85,Patient_85,73,Male,Warri,85,7,2026-07-26,Completed,Doctor_7,Dermatology,9,85,Flu,9,Medication,0,85,149268,Insurance,1
+86,Patient_86,71,Female,Abuja,86,8,2026-07-12,Completed,Doctor_8,Oncology,8,86,Hypertension,6,Therapy,0,86,107360,Card,1
+87,Patient_87,73,Male,Abuja,87,10,2026-07-28,Completed,Doctor_10,Gynecology,7,87,Malaria,7,Surgery,0,87,134402,Card,1
+88,Patient_88,42,Male,Benin,88,1,2026-07-19,Completed,Doctor_1,Cardiology,25,88,Malaria,6,Surgery,0,88,98267,Insurance,1
+89,Patient_89,18,Male,Benin,89,3,2026-07-26,Completed,Doctor_3,Pediatrics,5,89,Flu,5,Therapy,1,89,102698,Card,0
+90,Patient_90,72,Female,Port Harcourt,90,7,2026-07-21,Pending,Doctor_7,Dermatology,9,90,Hypertension,8,Medication,0,90,145232,Cash,0
+91,Patient_91,58,Female,Abuja,91,2,2026-07-04,Completed,Doctor_2,Neurology,8,91,Fracture,2,Medication,1,91,57741,Card,0
+92,Patient_92,20,Female,Lagos,92,5,2026-07-14,Completed,Doctor_5,General,12,92,Typhoid,3,Therapy,1,92,63502,Insurance,0
+93,Patient_93,28,Male,Lagos,93,10,2026-07-20,Pending,Doctor_10,Gynecology,7,93,Fracture,4,Therapy,0,93,69689,Cash,1
+94,Patient_94,58,Female,Benin,94,5,2026-07-26,Completed,Doctor_5,General,12,94,Flu,8,Therapy,0,94,142910,Cash,0
+95,Patient_95,46,Female,Port Harcourt,95,5,2026-07-14,Completed,Doctor_5,General,12,95,Fracture,5,Surgery,1,95,86527,Card,1
+96,Patient_96,24,Male,Benin,96,10,2026-07-10,Completed,Doctor_10,Gynecology,7,96,Malaria,5,Therapy,1,96,92969,Card,0
+97,Patient_97,54,Male,Port Harcourt,97,8,2026-07-10,Pending,Doctor_8,Oncology,8,97,Hypertension,4,Surgery,0,97,72176,Insurance,0
+98,Patient_98,57,Female,Abuja,98,2,2026-07-21,Pending,Doctor_2,Neurology,8,98,Flu,1,Surgery,0,98,21093,Insurance,1
+99,Patient_99,64,Male,Lagos,99,5,2026-07-14,Completed,Doctor_5,General,12,99,Typhoid,3,Medication,1,99,67675,Card,1
+100,Patient_100,71,Male,Warri,100,8,2026-07-10,Pending,Doctor_8,Oncology,8,100,Malaria,6,Surgery,0,100,97467,Cash,0
+101,Patient_101,73,Female,Port Harcourt,101,6,2026-07-13,Completed,Doctor_6,ENT,12,101,Flu,1,Therapy,1,101,24049,Card,1
+102,Patient_102,61,Female,Port Harcourt,102,7,2026-07-12,Pending,Doctor_7,Dermatology,9,102,Typhoid,2,Surgery,0,102,35820,Insurance,1
+103,Patient_103,76,Male,Lagos,103,8,2026-07-10,Pending,Doctor_8,Oncology,8,103,Malaria,7,Medication,0,103,111485,Cash,1
+104,Patient_104,49,Male,Lagos,104,4,2026-07-05,Pending,Doctor_4,Orthopedics,13,104,Fracture,7,Surgery,0,104,131970,Insurance,1
+105,Patient_105,55,Male,Benin,105,2,2026-07-20,Pending,Doctor_2,Neurology,8,105,Flu,7,Medication,0,105,132619,Card,0
+106,Patient_106,46,Female,Abuja,106,6,2026-07-22,Completed,Doctor_6,ENT,12,106,Hypertension,6,Therapy,0,106,106753,Cash,1
+107,Patient_107,35,Male,Lagos,107,8,2026-07-07,Completed,Doctor_8,Oncology,8,107,Malaria,10,Medication,0,107,165928,Cash,0
+108,Patient_108,68,Male,Lagos,108,9,2026-07-07,Completed,Doctor_9,Urology,22,108,Flu,4,Medication,1,108,84529,Cash,1
+109,Patient_109,72,Male,Abuja,109,9,2026-07-06,Completed,Doctor_9,Urology,22,109,Malaria,2,Medication,1,109,35486,Card,0
+110,Patient_110,55,Female,Lagos,110,3,2026-07-05,Completed,Doctor_3,Pediatrics,5,110,Hypertension,7,Medication,0,110,134433,Cash,1
+111,Patient_111,46,Female,Port Harcourt,111,10,2026-07-17,Completed,Doctor_10,Gynecology,7,111,Hypertension,4,Medication,1,111,88830,Insurance,1
+112,Patient_112,47,Male,Lagos,112,8,2026-07-14,Pending,Doctor_8,Oncology,8,112,Fracture,2,Therapy,0,112,49534,Cash,0
+113,Patient_113,38,Male,Lagos,113,3,2026-07-21,Completed,Doctor_3,Pediatrics,5,113,Hypertension,10,Therapy,0,113,165655,Card,1
+114,Patient_114,47,Female,Lagos,114,2,2026-07-21,Pending,Doctor_2,Neurology,8,114,Typhoid,9,Surgery,0,114,154796,Cash,1
+115,Patient_115,39,Female,Benin,115,7,2026-07-11,Cancelled,Doctor_7,Dermatology,9,115,Flu,7,Therapy,0,115,118352,Card,0
+116,Patient_116,61,Female,Lagos,116,2,2026-07-03,Pending,Doctor_2,Neurology,8,116,Malaria,7,Therapy,0,116,134208,Card,0
+117,Patient_117,53,Male,Port Harcourt,117,9,2026-07-22,Completed,Doctor_9,Urology,22,117,Fracture,2,Surgery,1,117,56801,Card,0
+118,Patient_118,79,Female,Port Harcourt,118,5,2026-07-19,Completed,Doctor_5,General,12,118,Typhoid,9,Medication,0,118,161519,Card,0
+119,Patient_119,72,Male,Warri,119,9,2026-07-25,Completed,Doctor_9,Urology,22,119,Hypertension,5,Medication,1,119,94061,Insurance,0
+120,Patient_120,56,Female,Lagos,120,3,2026-07-25,Completed,Doctor_3,Pediatrics,5,120,Flu,5,Surgery,1,120,80200,Cash,0
+121,Patient_121,54,Female,Lagos,121,3,2026-07-01,Cancelled,Doctor_3,Pediatrics,5,121,Hypertension,2,Medication,0,121,47327,Card,1
+122,Patient_122,39,Male,Warri,122,5,2026-07-25,Cancelled,Doctor_5,General,12,122,Hypertension,10,Medication,0,122,156723,Cash,0
+123,Patient_123,66,Male,Lagos,123,5,2026-07-14,Completed,Doctor_5,General,12,123,Hypertension,8,Surgery,0,123,138571,Card,0
+124,Patient_124,66,Male,Warri,124,7,2026-07-22,Completed,Doctor_7,Dermatology,9,124,Fracture,10,Therapy,0,124,176860,Card,0
+125,Patient_125,32,Female,Port Harcourt,125,1,2026-07-10,Completed,Doctor_1,Cardiology,25,125,Typhoid,4,Surgery,1,125,74484,Card,0
+126,Patient_126,18,Female,Benin,126,3,2026-07-18,Completed,Doctor_3,Pediatrics,5,126,Hypertension,4,Therapy,1,126,86890,Card,0
+127,Patient_127,43,Male,Benin,127,1,2026-07-03,Completed,Doctor_1,Cardiology,25,127,Hypertension,6,Surgery,0,127,113789,Card,1
+128,Patient_128,36,Male,Benin,128,1,2026-07-06,Pending,Doctor_1,Cardiology,25,128,Fracture,10,Therapy,0,128,166857,Cash,1
+129,Patient_129,72,Male,Abuja,129,7,2026-07-17,Completed,Doctor_7,Dermatology,9,129,Fracture,2,Surgery,1,129,59438,Card,0
+130,Patient_130,39,Male,Lagos,130,9,2026-07-17,Completed,Doctor_9,Urology,22,130,Typhoid,9,Surgery,0,130,151504,Insurance,0
+131,Patient_131,33,Male,Abuja,131,5,2026-07-20,Completed,Doctor_5,General,12,131,Malaria,3,Medication,1,131,70576,Card,1
+132,Patient_132,66,Female,Port Harcourt,132,10,2026-07-21,Completed,Doctor_10,Gynecology,7,132,Typhoid,6,Surgery,0,132,97237,Card,1
+133,Patient_133,58,Female,Warri,133,10,2026-07-17,Completed,Doctor_10,Gynecology,7,133,Flu,2,Surgery,1,133,49808,Cash,0
+134,Patient_134,41,Female,Lagos,134,2,2026-07-17,Completed,Doctor_2,Neurology,8,134,Fracture,7,Therapy,0,134,128163,Insurance,0
+135,Patient_135,46,Male,Warri,135,10,2026-07-05,Completed,Doctor_10,Gynecology,7,135,Fracture,1,Medication,1,135,31253,Insurance,0
+136,Patient_136,50,Male,Lagos,136,4,2026-07-15,Cancelled,Doctor_4,Orthopedics,13,136,Hypertension,9,Therapy,0,136,145201,Card,1
+137,Patient_137,76,Female,Benin,137,7,2026-07-22,Cancelled,Doctor_7,Dermatology,9,137,Malaria,10,Therapy,0,137,176210,Card,0
+138,Patient_138,39,Male,Port Harcourt,138,7,2026-07-24,Completed,Doctor_7,Dermatology,9,138,Typhoid,10,Surgery,0,138,157670,Insurance,0
+139,Patient_139,76,Female,Warri,139,7,2026-07-23,Completed,Doctor_7,Dermatology,9,139,Flu,2,Therapy,1,139,47343,Insurance,1
+140,Patient_140,70,Male,Port Harcourt,140,2,2026-07-14,Completed,Doctor_2,Neurology,8,140,Flu,9,Medication,0,140,151881,Card,0
+141,Patient_141,78,Male,Warri,141,8,2026-07-05,Completed,Doctor_8,Oncology,8,141,Malaria,3,Surgery,1,141,53314,Insurance,0
+142,Patient_142,60,Female,Port Harcourt,142,3,2026-07-05,Completed,Doctor_3,Pediatrics,5,142,Typhoid,3,Therapy,1,142,70471,Cash,1
+143,Patient_143,20,Female,Warri,143,4,2026-07-20,Pending,Doctor_4,Orthopedics,13,143,Fracture,5,Medication,0,143,97498,Cash,1
+144,Patient_144,79,Female,Abuja,144,6,2026-07-19,Completed,Doctor_6,ENT,12,144,Fracture,8,Surgery,0,144,137513,Insurance,1
+145,Patient_145,79,Male,Abuja,145,10,2026-07-09,Completed,Doctor_10,Gynecology,7,145,Fracture,1,Surgery,1,145,38171,Cash,0
+146,Patient_146,36,Male,Abuja,146,5,2026-07-17,Completed,Doctor_5,General,12,146,Fracture,3,Medication,1,146,57275,Card,1
+147,Patient_147,77,Male,Benin,147,1,2026-07-12,Completed,Doctor_1,Cardiology,25,147,Fracture,4,Medication,1,147,77285,Cash,0
+148,Patient_148,38,Male,Warri,148,3,2026-07-10,Completed,Doctor_3,Pediatrics,5,148,Typhoid,8,Therapy,0,148,140371,Card,0
+149,Patient_149,75,Male,Lagos,149,5,2026-07-05,Completed,Doctor_5,General,12,149,Hypertension,9,Therapy,0,149,153869,Cash,1
+150,Patient_150,33,Female,Lagos,150,1,2026-07-21,Completed,Doctor_1,Cardiology,25,150,Fracture,10,Medication,0,150,158632,Card,0
+151,Patient_151,58,Male,Abuja,151,5,2026-07-20,Completed,Doctor_5,General,12,151,Typhoid,6,Therapy,0,151,108650,Cash,0
+152,Patient_152,51,Female,Lagos,152,9,2026-07-26,Completed,Doctor_9,Urology,22,152,Hypertension,9,Medication,0,152,152794,Card,0
+153,Patient_153,58,Female,Warri,153,5,2026-07-12,Cancelled,Doctor_5,General,12,153,Flu,2,Medication,0,153,59017,Insurance,0
+154,Patient_154,67,Female,Abuja,154,1,2026-07-11,Completed,Doctor_1,Cardiology,25,154,Fracture,3,Therapy,1,154,65680,Insurance,0
+155,Patient_155,69,Male,Lagos,155,8,2026-07-07,Completed,Doctor_8,Oncology,8,155,Typhoid,1,Medication,1,155,30341,Card,1
+156,Patient_156,70,Female,Warri,156,1,2026-07-07,Cancelled,Doctor_1,Cardiology,25,156,Flu,5,Medication,0,156,101487,Card,1
+157,Patient_157,25,Female,Benin,157,7,2026-07-13,Cancelled,Doctor_7,Dermatology,9,157,Typhoid,6,Surgery,0,157,117677,Card,1
+158,Patient_158,77,Female,Lagos,158,7,2026-07-20,Completed,Doctor_7,Dermatology,9,158,Hypertension,3,Surgery,1,158,60525,Cash,0
+159,Patient_159,38,Female,Warri,159,8,2026-07-14,Completed,Doctor_8,Oncology,8,159,Fracture,3,Surgery,1,159,64651,Cash,1
+160,Patient_160,57,Female,Warri,160,1,2026-07-21,Completed,Doctor_1,Cardiology,25,160,Flu,7,Therapy,0,160,134572,Insurance,0
+161,Patient_161,78,Male,Abuja,161,10,2026-07-15,Completed,Doctor_10,Gynecology,7,161,Typhoid,1,Medication,1,161,27733,Insurance,1
+162,Patient_162,41,Female,Port Harcourt,162,1,2026-07-22,Completed,Doctor_1,Cardiology,25,162,Flu,8,Surgery,0,162,139547,Cash,0
+163,Patient_163,51,Female,Benin,163,6,2026-07-08,Completed,Doctor_6,ENT,12,163,Malaria,2,Therapy,1,163,41096,Card,1
+164,Patient_164,76,Male,Warri,164,5,2026-07-07,Cancelled,Doctor_5,General,12,164,Flu,10,Therapy,0,164,171095,Cash,0
+165,Patient_165,26,Male,Benin,165,3,2026-07-15,Pending,Doctor_3,Pediatrics,5,165,Flu,2,Therapy,0,165,46384,Insurance,0
+166,Patient_166,53,Female,Warri,166,3,2026-07-23,Cancelled,Doctor_3,Pediatrics,5,166,Flu,3,Therapy,0,166,57347,Cash,0
+167,Patient_167,68,Male,Abuja,167,8,2026-07-18,Completed,Doctor_8,Oncology,8,167,Flu,10,Surgery,0,167,173076,Cash,0
+168,Patient_168,22,Female,Benin,168,8,2026-07-25,Completed,Doctor_8,Oncology,8,168,Hypertension,7,Medication,0,168,114106,Card,0
+169,Patient_169,46,Female,Port Harcourt,169,6,2026-07-27,Completed,Doctor_6,ENT,12,169,Hypertension,9,Medication,0,169,144228,Card,0
+170,Patient_170,71,Male,Port Harcourt,170,3,2026-07-06,Completed,Doctor_3,Pediatrics,5,170,Typhoid,6,Surgery,0,170,112003,Card,0
+171,Patient_171,34,Male,Port Harcourt,171,5,2026-07-10,Completed,Doctor_5,General,12,171,Hypertension,10,Medication,0,171,171468,Insurance,0
+172,Patient_172,55,Male,Abuja,172,10,2026-07-20,Cancelled,Doctor_10,Gynecology,7,172,Hypertension,6,Medication,0,172,95929,Cash,0
+173,Patient_173,78,Female,Abuja,173,10,2026-07-21,Completed,Doctor_10,Gynecology,7,173,Fracture,1,Therapy,1,173,37877,Card,1
+174,Patient_174,48,Male,Benin,174,5,2026-07-23,Completed,Doctor_5,General,12,174,Typhoid,1,Surgery,1,174,33619,Card,1
+175,Patient_175,31,Female,Port Harcourt,175,3,2026-07-23,Completed,Doctor_3,Pediatrics,5,175,Flu,6,Surgery,0,175,99284,Card,0
+176,Patient_176,38,Male,Benin,176,2,2026-07-08,Completed,Doctor_2,Neurology,8,176,Malaria,3,Medication,1,176,59509,Card,1
+177,Patient_177,33,Male,Warri,177,10,2026-07-07,Cancelled,Doctor_10,Gynecology,7,177,Fracture,3,Therapy,0,177,65296,Card,1
+178,Patient_178,49,Male,Lagos,178,7,2026-07-08,Completed,Doctor_7,Dermatology,9,178,Hypertension,4,Surgery,1,178,66594,Cash,1
+179,Patient_179,49,Female,Warri,179,9,2026-07-04,Completed,Doctor_9,Urology,22,179,Typhoid,7,Surgery,0,179,133838,Card,1
+180,Patient_180,41,Male,Benin,180,1,2026-07-07,Completed,Doctor_1,Cardiology,25,180,Hypertension,6,Surgery,0,180,97409,Card,1
+181,Patient_181,66,Female,Port Harcourt,181,10,2026-07-04,Completed,Doctor_10,Gynecology,7,181,Flu,7,Surgery,0,181,128279,Card,0
+182,Patient_182,30,Female,Port Harcourt,182,1,2026-07-05,Completed,Doctor_1,Cardiology,25,182,Fracture,6,Therapy,0,182,109974,Cash,0
+183,Patient_183,38,Female,Abuja,183,7,2026-07-24,Pending,Doctor_7,Dermatology,9,183,Hypertension,5,Surgery,0,183,96623,Insurance,1
+184,Patient_184,63,Female,Benin,184,1,2026-07-22,Completed,Doctor_1,Cardiology,25,184,Fracture,2,Therapy,1,184,45081,Insurance,0
+185,Patient_185,56,Female,Warri,185,10,2026-07-24,Completed,Doctor_10,Gynecology,7,185,Hypertension,1,Surgery,1,185,25587,Insurance,1
+186,Patient_186,27,Male,Lagos,186,10,2026-07-04,Pending,Doctor_10,Gynecology,7,186,Malaria,4,Surgery,0,186,75279,Card,0
+187,Patient_187,44,Male,Benin,187,9,2026-07-16,Cancelled,Doctor_9,Urology,22,187,Typhoid,1,Therapy,0,187,26794,Insurance,1
+188,Patient_188,60,Female,Port Harcourt,188,7,2026-07-06,Completed,Doctor_7,Dermatology,9,188,Hypertension,8,Surgery,0,188,142900,Card,1
+189,Patient_189,57,Female,Abuja,189,4,2026-07-10,Completed,Doctor_4,Orthopedics,13,189,Flu,4,Surgery,1,189,88098,Cash,1
+190,Patient_190,38,Female,Warri,190,9,2026-07-26,Pending,Doctor_9,Urology,22,190,Flu,5,Medication,0,190,98791,Insurance,1
+191,Patient_191,75,Female,Warri,191,3,2026-07-10,Completed,Doctor_3,Pediatrics,5,191,Flu,2,Surgery,1,191,56494,Card,1
+192,Patient_192,31,Male,Port Harcourt,192,5,2026-07-23,Pending,Doctor_5,General,12,192,Typhoid,5,Medication,0,192,100174,Insurance,0
+193,Patient_193,33,Male,Port Harcourt,193,4,2026-07-02,Completed,Doctor_4,Orthopedics,13,193,Fracture,2,Surgery,1,193,58506,Card,0
+194,Patient_194,61,Male,Lagos,194,9,2026-07-06,Pending,Doctor_9,Urology,22,194,Fracture,7,Surgery,0,194,131316,Cash,1
+195,Patient_195,38,Female,Lagos,195,2,2026-07-08,Completed,Doctor_2,Neurology,8,195,Malaria,9,Medication,0,195,153693,Cash,0
+196,Patient_196,71,Female,Benin,196,3,2026-07-28,Pending,Doctor_3,Pediatrics,5,196,Malaria,5,Medication,0,196,89777,Insurance,0
+197,Patient_197,77,Female,Warri,197,8,2026-07-18,Pending,Doctor_8,Oncology,8,197,Fracture,9,Medication,0,197,156522,Card,1
+198,Patient_198,30,Male,Warri,198,3,2026-07-21,Cancelled,Doctor_3,Pediatrics,5,198,Typhoid,5,Medication,0,198,104137,Card,1
+199,Patient_199,54,Male,Abuja,199,10,2026-07-13,Pending,Doctor_10,Gynecology,7,199,Hypertension,7,Surgery,0,199,112842,Card,0
+200,Patient_200,29,Male,Benin,200,6,2026-07-01,Pending,Doctor_6,ENT,12,200,Fracture,5,Medication,0,200,94638,Card,1
