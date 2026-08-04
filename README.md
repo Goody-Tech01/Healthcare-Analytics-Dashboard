@@ -4,6 +4,13 @@
 
 This project is an interactive healthcare analytics dashboard built using **Python, Streamlit, Pandas, Plotly, and Scikit-learn**. It allows users to explore healthcare data through interactive visualizations and make predictions using a **Decision Tree Classifier**.
 
+## 🚀 Live Demo
+
+View the live dashboard here:
+
+🔗 https://healthcare-analytics-dashboard-kqxv6wvjq6wa9twyupylmt.streamlit.app/
+
+
 ## Features
 
 - Interactive dashboard
